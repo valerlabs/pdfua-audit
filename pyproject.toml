@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdfua-audit"
+version = "0.1.0"
+description = "Fast offline-first PDF/UA-1, ADA Title II, and EU EAA accessibility pre-audit CLI & MCP server."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = [
+    "pikepdf>=9.0.0",
+    "pymupdf>=1.24.0",
+]
+
+[project.scripts]
+pdfua-audit = "pdfua_audit:main"
+pdfua-audit-mcp = "mcp_server:main"
