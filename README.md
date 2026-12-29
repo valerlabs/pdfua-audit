@@ -69,3 +69,7 @@ If your agency or organization has a backlog of untagged PDFs for **ADA Title II
 ## License
 
 MIT License — Copyright (c) 2026 Valer Labs.
+
+## Technical Guide
+
+- [Passing All 106 ISO 14289-1 (PDF/UA-1) Rules Offline with veraPDF 1.30.4](docs/ada-title-ii-2027-verapdf-offline-audit.md)
