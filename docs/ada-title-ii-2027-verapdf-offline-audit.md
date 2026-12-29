@@ -46,4 +46,4 @@ pip install -e .
 python pdfua_audit.py --pdf ./public/annual-report.pdf --json
 ```
 
-An open-source MIT CLI & MCP wrapper (`pdfua-audit`) that parses `veraPDF` MRR reports and flags common ADA Title II / PDF/UA-1 blockers is maintained at https://github.com/valerlabs/pdfua-audit (remediation showcase & sample verified outputs: https://pdfua-valerlabs.vercel.app/).
+An open-source MIT CLI & MCP wrapper (`pdfua-audit`) that parses `veraPDF` MRR reports and flags common ADA Title II / PDF/UA-1 blockers is maintained at https://github.com/valerlabs/pdfua-audit (remediation showcase & sample verified outputs: https://pdfua.valerlabs.com/).
