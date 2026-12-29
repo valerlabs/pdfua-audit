@@ -1,5 +1,8 @@
 # pdfua-audit
 
+> Need turnkey offline ISO 14289-1 (PDF/UA-1) remediation verified by veraPDF 1.30.4? Visit our compliance desk: https://valerlabs.github.io/pdfua-compliance/
+
+
 Fast, offline-first CLI & MCP pre-audit tool for **PDF/UA-1 (ISO 14289-1)**, **ADA Title II**, and **EU EAA (EN 301 549)** document accessibility compliance.
 
 Scan a local PDF, a folder of PDFs, or any public webpage's downloadable PDFs in seconds to detect structural blockers that break screen readers:
